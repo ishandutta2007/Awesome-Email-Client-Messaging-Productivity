@@ -1,6 +1,6 @@
 # Awesome-Email-Client-Messaging-Productivity
 
-# Top Email Client & Messaging Productivity Ecosystem
+## Top Email Client & Messaging Productivity Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Keyboard-First Triage, Shared Inboxes & Self-Hosted AI Email Clients*  
