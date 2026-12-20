@@ -1,26 +1,48 @@
-# Awesome-Email-Client-Messaging-Productivity
+<div align="center">
 
-## Top Email Client & Messaging Productivity Ecosystem
+<img src="./assets/banner.svg" alt="Awesome Email Client and Messaging Productivity Banner" width="100%" />
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Keyboard-First Triage, Shared Inboxes & Self-Hosted AI Email Clients*  
-**Last updated: March 2026**
+# 📧 Awesome Email Client & Messaging Productivity
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Email Client & Messaging Productivity**. These tools help teams and individuals process email faster—covering everything from AI-powered assistants that pre-draft replies and organize inboxes to shared-inbox platforms that turn email into a collaborative workspace.
+<p>
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Email-Client-Messaging-Productivity/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Email-Client-Messaging-Productivity?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Email-Client-Messaging-Productivity/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Examples** include Superhuman, Front, Missive, Spark Mail, Proton Mail, Fastmail, Hey, Shortwave, Gmail, and Microsoft Outlook (the category leaders).
+**Curated List of Top SaaS Email Clients, Shared Inboxes & Open-Source AI Email Projects**  
+*Focused on Keyboard-First Triage, Collaborative Team Inboxes & Self-Hosted AI Email Assistants*  
+**Last updated: December 2026**
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted email productivity, open-source AI email assistants, and community-driven shared inboxes—ideal for teams seeking data sovereignty, avoiding per-seat AI add-on fees, and maintaining full control over their inbox data. The open-source landscape is genuinely functional: **Inbox Zero** provides a complete AI email assistant and client with self-hosting via CLI , **Macro Mail** offers a keyboard-first workspace combining email, chat, tasks, and AI agents , and **Chatwoot** delivers an MIT-licensed shared inbox for teams moving off Front .
+</div>
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+---
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+This repository tracks notable **SaaS platforms** and **open-source GitHub projects** for **Email Client & Messaging Productivity**. These tools help teams and individuals process email faster—covering everything from AI-powered assistants that pre-draft replies and organize inboxes to shared-inbox platforms that turn email into a collaborative workspace.
 
-## SaaS/Hosted Platforms
+**Open-source emphasis**: This section highlights major active projects for self-hosted email productivity, open-source AI email assistants, and community-driven shared inboxes—ideal for teams seeking data sovereignty, avoiding per-seat AI add-on fees, and maintaining full control over their inbox data.
+
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
+
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [☕ Support](#-support)
+
+---
+
+## 📊 Sector Overview & Market Dynamics
+
+The global email client and application software market is valued at approximately **$1.9B–$2.1B** (with broader enterprise messaging and server ecosystems exceeding **$5.7B**), growing at a **6.5%–11% CAGR** driven by AI copilot adoption and cloud migrations. Structurally, the sector is **highly concentrated at the top**—Apple Mail, Gmail, and Microsoft Outlook control roughly 90%+ of consumer and enterprise seats—while the remaining edge is **moderately fragmented** across specialized, high-margin SaaS tools (keyboard-first clients, shared inboxes) and open-source alternatives.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -30,50 +52,80 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Missive](https://missiveapp.com/)** | **Collaborative email and chat for teams.** Combines shared inboxes, internal chat, and task management. Positioned for teams wanting email and messaging in one workspace. | Starter from $14/user/mo (annual) or $18/mo; Productive from $24/user/mo (annual) | 30-day free trial of Productive plan (up to 25 users; no permanent free plan) | ~$5M+ est. ARR (bootstrapped) |
 | **[Shortwave](https://www.shortwave.com/)** | **AI-powered email client for Gmail.** Uses AI to summarize threads, draft replies, and organize inboxes. Positioned for individuals and teams wanting AI assistance without switching email providers. | Pro from $18/seat/mo; Business from $30–$45+/seat/mo | Free forever: 90-day search history, limited daily AI quota, max 15 threads/search, branded signature | ~$1.9M est. ARR ($9M raised) |
 
-## Open-Source GitHub Projects
+---
 
-- **[Inbox Zero](https://github.com/elie222/inbox-zero)**  
-  **The most complete open-source AI email assistant and client.** **Open source** with a hosted version at getinboxzero.com . **Two parts**: an AI email assistant that works on Gmail or Outlook accounts, and an email client . **AI Personal Assistant** organizes inbox and pre-drafts replies in your tone and style . **AI Rules**: explain in plain English how the AI should handle your inbox . **Reply Zero** tracks emails to reply to and those awaiting responses . **Bulk Unsubscriber** and **Bulk Archiver** for inbox cleanup . **Cold Email Blocker** auto-blocks cold emails . **Email Analytics** tracks activity and trends . **Meeting Briefs** pull context from email and calendar before every meeting . **Smart Filing** saves attachments to Google Drive or OneDrive . **Slack & Telegram Integration** lets you manage your inbox from those apps . **Email client**: fast, split inbox, multiple accounts, team comments; web and desktop open source (Electron), iOS native Swift app (not open source yet but can connect to self-hosted server), Android React Native . **Self-hosting**: `npx @inbox-zero/cli setup` then `start`—requires Docker and Node.js v24+ . **Best for teams wanting a self-hosted AI email assistant** with full control over data and customizable rules.
+## 🔓 Open-Source GitHub Projects
 
-- **[Macro Mail](https://github.com/macro-inc/macro)**  
-  **The most complete open-source workspace combining email, chat, tasks, and AI agents.** **AGPL-3.0**, **5,337 GitHub stars** and growing . **Keyboard-first design**: navigate, triage, and act on messages without touching the mouse . **@mention anything**: people, docs, tasks, channels can be referenced in email and opened in the Macro ecosystem . **Built-in chat**: all communication in one place . **Task management**: tied directly to the inbox for creating actionable items from email . **AI agents**: can take actions inside the workspace—email drafting, automations, tag labeling . **Positioned as an open-source alternative to Superhuman** but with a broader workspace scope . **Best for professionals and teams** who find standard email clients too passive and want AI woven into drafting, summarization, and agent actions throughout the product .
+Sorted by GitHub star count (descending):
 
-- **[Chatwoot](https://github.com/chatwoot/chatwoot)**  
-  **The most mature open-source shared inbox for teams moving off Front.** **MIT licensed** for the core, **37k+ GitHub stars** . **Shared inbox with assignment, internal comments, @mentions**—keeps Front's workflow without plan tiers that cap headcount . **Live chat, email, WhatsApp, Instagram, Facebook, TikTok, Telegram, LINE, and SMS** in a single inbox on every paid plan . **Captain** AI agent and copilot with monthly AI credit allowance instead of per-resolution fees . **Self-hosted Community Edition** runs free on your own servers without AI, voice, or SSO . **Paid plans from $19 per agent** for email, WhatsApp, social channels, and AI . **Best for support and operations teams** wanting a shared inbox with multi-channel coverage and self-hosting options.
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+  **The most mature open-source shared inbox for teams moving off Front.** **MIT licensed** for the core. Shared inbox with assignment, internal comments, @mentions, live chat, email, WhatsApp, Instagram, Facebook, TikTok, Telegram, LINE, and SMS in a single inbox. Includes **Captain** AI agent and self-hosted Community Edition.
 
-- **[Thunderbird](https://github.com/mozilla/releases-comm-central)**  
-  **The most mature open-source desktop email client.** **MPL-2.0 licensed**, **free** . **Cross-platform** on Windows, Mac, Linux, and Android; iPhone/iPad in public beta on TestFlight . **Unified inbox** for multiple accounts, **tags** (Important, Work, Personal, To-Do, Later plus custom), **calendar and task integration** with a dedicated Today pane . **Extensions and themes** ecosystem with Add-ons manager . **Thunderbird v128 Nebula** update brought a redesigned card view, accent colors, refreshed icons, streamlined navigation, and improved context menu . **No AI bloat**—privacy-focused, no account required at an editor . **Best for individuals and teams** wanting a proven, privacy-respecting desktop client with no vendor lock-in.
+- **[Mailspring](https://github.com/Foundry376/Mailspring)** [![GitHub stars](https://img.shields.io/github/stars/Foundry376/Mailspring?style=social&color=white)](https://github.com/Foundry376/Mailspring/stargazers)  
+  **Extensible, cross-platform desktop email client.** **GPL-3.0 licensed**. Features a unified inbox, touch and gesture support, advanced search, snoozing, send later, mail rules, and customizable themes across Windows, macOS, and Linux.
 
-- **[Meron](https://github.com/meron-app/meron)**  
-  **Open-source email client with kanban and chat views.** **AGPL-3.0**, **114 GitHub stars** . **Fast and secure** with kanban-style email organization and built-in chat . **Best for teams wanting a visual, kanban-based email workflow** in a lightweight open-source client.
+- **[Thunderbird (Android / K-9 Mail)](https://github.com/thunderbird/thunderbird-android)** [![GitHub stars](https://img.shields.io/github/stars/thunderbird/thunderbird-android?style=social&color=white)](https://github.com/thunderbird/thunderbird-android/stargazers)  
+  **The flagship open-source mobile email client.** **Apache-2.0 licensed**. Privacy-focused, unified inbox, multi-account support, OpenPGP encryption, and seamless sync with Thunderbird desktop.
 
-- **[Flectar Mail](https://github.com/flectar/mail)**  
-  **Open-source email client built for speed.** **AGPL-3.0**, **1.9k GitHub stars** . **Native performance, instant startup, as little as 20 MB of RAM** . **Best for users wanting a fast, lightweight desktop client** without AI or team features.
+- **[Inbox Zero](https://github.com/elie222/inbox-zero)** [![GitHub stars](https://img.shields.io/github/stars/elie222/inbox-zero?style=social&color=white)](https://github.com/elie222/inbox-zero/stargazers)  
+  **The most complete open-source AI email assistant and client.** Works on Gmail or Outlook with an AI Personal Assistant, plain-English AI Rules, Reply Zero tracking, Bulk Unsubscriber, Cold Email Blocker, Email Analytics, Meeting Briefs, and Slack/Telegram integration. Self-hostable via `npx @inbox-zero/cli setup`.
 
-### Additional Strong Open-Source Options
+- **[Roundcube Webmail](https://github.com/roundcube/roundcubemail)** [![GitHub stars](https://img.shields.io/github/stars/roundcube/roundcubemail?style=social&color=white)](https://github.com/roundcube/roundcubemail/stargazers)  
+  **Browser-based multilingual IMAP client.** **GPL-3.0 licensed**. Offers an application-like user interface with MIME support, address book, folder manipulation, message searching, spell checking, and a rich plugin API.
 
-- **GizTUI** (MIT) — **AI-powered Gmail terminal client** in Go. Full email operations, AI summarization with Ollama/Bedrock, deterministic rules engine (`:rules`), Slack forwarding, Obsidian ingestion, calendar RSVP . **Privacy-first**: no data leaves your machine except to Gmail and configured integrations . **Best for terminal-centric users** wanting AI email management with local AI options .
-- **Nmail** (MIT) — **AI-powered local email client** with IMAP/SMTP, AI sorting/filtering/pre-drafting, daily AI morning brief, CLI agent channel . **All data stays on your machine**; AI uses your own OpenAI-compatible API key or local Ollama . **Trade-off**: UI and docs currently Chinese-only . **Best for privacy-focused users** wanting local AI email management .
-- **Agent-Native Mail** (open source) — **Agent-native alternative to Superhuman** for Gmail. Keyboard-first triage, multiple accounts, natural-language auto-triage rules, open/click tracking, Slack queue for teammate review . **Best for developers** wanting a hackable, agent-powered Gmail client .
-- **Metis Suite** (AGPL-3.0) — **Open-source mail, calendar, and drive client** connecting Gmail, Microsoft 365, Zoho, IMAP/SMTP, CalDAV, S3, WebDAV, FTP, SFTP with AI assistant, automations, and phishing warnings . **Best for users wanting an all-in-one PIM client** with self-hosting options .
-- **Hylki** (AGPL-3.0) — **Fast GNOME-native email client** with three-pane layout, unified inbox, OAuth support . **Best for Linux/GNOME users** wanting a lightweight native client .
+- **[Macro Mail](https://github.com/macro-inc/macro)** [![GitHub stars](https://img.shields.io/github/stars/macro-inc/macro?style=social&color=white)](https://github.com/macro-inc/macro/stargazers)  
+  **Open-source workspace combining email, chat, tasks, and AI agents.** **AGPL-3.0 licensed**. Keyboard-first design with `@mention` for people, docs, tasks, and channels, built-in chat, task management, and AI agents for drafting and automations.
 
-**Frameworks for building custom systems**: Choose **Inbox Zero** for a self-hosted AI email assistant with customizable rules , **Macro Mail** for a keyboard-first workspace combining email, chat, tasks, and AI agents , or **Chatwoot** for a shared inbox with multi-channel support . For a proven desktop client without AI, **Thunderbird** remains the mature standard .
+- **[Flectar Mail](https://github.com/flectar/mail)** [![GitHub stars](https://img.shields.io/github/stars/flectar/mail?style=social&color=white)](https://github.com/flectar/mail/stargazers)  
+  **Open-source email client built for speed.** **AGPL-3.0 licensed**. Native performance, instant startup, and as little as 20 MB of RAM for users wanting a fast, lightweight desktop client.
 
-## How to Contribute
+- **[SnappyMail](https://github.com/the-djmaze/snappymail)** [![GitHub stars](https://img.shields.io/github/stars/the-djmaze/snappymail?style=social&color=white)](https://github.com/the-djmaze/snappymail/stargazers)  
+  **Simple, modern, and fast web-based email client.** **AGPL-3.0 licensed**. Lightweight PHP-based webmail with low server footprint, PGP encryption, Sieve filtering, and modern responsive UI.
+
+### 🌱 Additional Open-Source Options
+
+- **GizTUI** (MIT) — **AI-powered Gmail terminal client** in Go with Ollama/Bedrock summarization, deterministic `:rules`, Slack forwarding, and Obsidian ingestion.
+- **Nmail** (MIT) — **AI-powered local email client** with IMAP/SMTP, AI sorting/pre-drafting, daily morning brief, and local Ollama support.
+- **Agent-Native Mail** (Open Source) — **Agent-native alternative to Superhuman** for Gmail with keyboard-first triage and natural-language auto-triage rules.
+- **Metis Suite** (AGPL-3.0) — **Open-source mail, calendar, and drive client** connecting Gmail, Microsoft 365, Zoho, IMAP/SMTP, and CalDAV with AI automations.
+- **Hylki** (AGPL-3.0) — **Fast GNOME-native email client** with three-pane layout, unified inbox, and OAuth support.
+
+---
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+4. Submit a PR with a short explanation.
 
-Star the repo if you find it useful!
+⭐ Star the repo if you find it useful!
 
-## Disclaimer
+---
+
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Email clients handle sensitive communications and credentials; **self-hosted options keep email data on your infrastructure**, while SaaS platforms transmit data to third parties. Review OAuth scopes and data handling policies before connecting accounts.
-- **Tool choice depends on whether you need AI assistance, shared inbox collaboration, or a proven desktop client.** **Inbox Zero is the most complete self-hosted AI email assistant** with customizable rules and a full client . **Macro Mail is the most ambitious workspace** combining email, chat, tasks, and AI agents—but it's a different category from pure email clients . **Chatwoot is the shared-inbox standard** for teams moving off Front, with MIT licensing and self-hosting . **Thunderbird is the mature desktop client** with no AI bloat and strong privacy . **Missive and Front are quote-only SaaS** with seat caps that create friction as teams grow . **Validate whether you need AI triage (Inbox Zero, Shortwave), shared inbox (Chatwoot, Front), or a fast desktop client (Thunderbird, Flectar)** before committing.
+- **Tool choice depends on whether you need AI assistance, shared inbox collaboration, or a proven desktop client.**
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Email-Client-Messaging-Productivity&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Email-Client-Messaging-Productivity&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+Thank you for exploring **Awesome Email Client & Messaging Productivity**! 🙏  
+If you found this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your team or community
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ff69b4?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
