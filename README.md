@@ -22,20 +22,13 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Superhuman](https://superhuman.com/)**  
-  **The keyboard-first email client benchmark.** Built for speed with AI-powered triage, instant replies, and follow-up reminders. Positioned for professionals who live in their inbox and want to move fast without touching the mouse.
-
-- **[Front](https://front.com/)**  
-  **Shared inbox platform for team email.** Turns shared mailboxes into collaborative workspaces with assignment, internal comments, @mentions, and SLAs. **Starter tops out at 10 seats and Professional at 50**—a friction point as teams grow . Native WhatsApp costs Meta's fees plus an admin charge, and Copilot is a per-seat add-on below Enterprise .
-
-- **[Missive](https://missiveapp.com/)**  
-  **Collaborative email and chat for teams.** Combines shared inboxes, internal chat, and task management. Positioned for teams wanting email and messaging in one workspace.
-
-- **[Spark Mail](https://sparkmailapp.com/)**  
-  **Smart email client with AI and team features.** Prioritizes important emails, offers smart inbox categorization, and supports team collaboration on drafts. **No Linux or web version**—Mac, Windows, Android, and iOS only .
-
-- **[Shortwave](https://www.shortwave.com/)**  
-  **AI-powered email client for Gmail.** Uses AI to summarize threads, draft replies, and organize inboxes. Positioned for individuals and teams wanting AI assistance without switching email providers.
+| Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[Front](https://front.com/)** | **Shared inbox platform for team email.** Turns shared mailboxes into collaborative workspaces with assignment, internal comments, @mentions, and SLAs. **Starter tops out at 10 seats and Professional at 50**—a friction point as teams grow. Native WhatsApp costs Meta's fees plus an admin charge, and Copilot is a per-seat add-on below Enterprise. | Starter from $25/seat/mo (annual) or $35/mo; Professional from $65/seat/mo (annual) | 14-day free trial (no permanent free plan) | $100M+ ARR; $1.7B valuation (Series D) |
+| **[Superhuman](https://superhuman.com/)** | **The keyboard-first email client benchmark.** Built for speed with AI-powered triage, instant replies, and follow-up reminders. Positioned for professionals who live in their inbox and want to move fast without touching the mouse. | Starter from $25/mo (annual) or $30/mo; Business from $33/mo (annual) | No free plan; 1-on-1 onboarding evaluation / refund policy | ~$35M ARR; $825M–$850M peak valuation (acquired by Grammarly in 2025) |
+| **[Spark Mail](https://sparkmailapp.com/)** | **Smart email client with AI and team features.** Prioritizes important emails, offers smart inbox categorization, and supports team collaboration on drafts. **No Linux or web version**—Mac, Windows, Android, and iOS only. | Plus from $8.25/user/mo ($99/yr) or $10/mo; Pro from $16.58/user/mo ($199/yr) | Free forever: unlimited accounts, 1-month AI search history, 5 lifetime AI meeting notes, 2 co-authors | ~$15M–$36M+ est. annual revenue (Readdle, bootstrapped) |
+| **[Missive](https://missiveapp.com/)** | **Collaborative email and chat for teams.** Combines shared inboxes, internal chat, and task management. Positioned for teams wanting email and messaging in one workspace. | Starter from $14/user/mo (annual) or $18/mo; Productive from $24/user/mo (annual) | 30-day free trial of Productive plan (up to 25 users; no permanent free plan) | ~$5M+ est. ARR (bootstrapped) |
+| **[Shortwave](https://www.shortwave.com/)** | **AI-powered email client for Gmail.** Uses AI to summarize threads, draft replies, and organize inboxes. Positioned for individuals and teams wanting AI assistance without switching email providers. | Pro from $18/seat/mo; Business from $30–$45+/seat/mo | Free forever: 90-day search history, limited daily AI quota, max 15 threads/search, branded signature | ~$1.9M est. ARR ($9M raised) |
 
 ## Open-Source GitHub Projects
 
