@@ -6,7 +6,7 @@
 
 <p>
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-Email-Client-Messaging-Productivity/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Email-Client-Messaging-Productivity?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Email-Client-Messaging-Productivity/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Email-Client-Messaging-Productivity?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
 <a href="https://github.com/ishandutta2007/Awesome-Email-Client-Messaging-Productivity/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome" /></a>
 <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -56,30 +56,30 @@ The global email client and application software market is valued at approximate
 
 ## 🔓 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub_Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
   **The most mature open-source shared inbox for teams moving off Front.** **MIT licensed** for the core. Shared inbox with assignment, internal comments, @mentions, live chat, email, WhatsApp, Instagram, Facebook, TikTok, Telegram, LINE, and SMS in a single inbox. Includes **Captain** AI agent and self-hosted Community Edition.
 
-- **[Mailspring](https://github.com/Foundry376/Mailspring)** [![GitHub stars](https://img.shields.io/github/stars/Foundry376/Mailspring?style=social&color=white)](https://github.com/Foundry376/Mailspring/stargazers)  
+- **[Mailspring](https://github.com/Foundry376/Mailspring)** [![GitHub_Stars](https://img.shields.io/github/stars/Foundry376/Mailspring?style=social&color=white)](https://github.com/Foundry376/Mailspring/stargazers)  
   **Extensible, cross-platform desktop email client.** **GPL-3.0 licensed**. Features a unified inbox, touch and gesture support, advanced search, snoozing, send later, mail rules, and customizable themes across Windows, macOS, and Linux.
 
-- **[Thunderbird (Android / K-9 Mail)](https://github.com/thunderbird/thunderbird-android)** [![GitHub stars](https://img.shields.io/github/stars/thunderbird/thunderbird-android?style=social&color=white)](https://github.com/thunderbird/thunderbird-android/stargazers)  
+- **[Thunderbird (Android / K-9 Mail)](https://github.com/thunderbird/thunderbird-android)** [![GitHub_Stars](https://img.shields.io/github/stars/thunderbird/thunderbird-android?style=social&color=white)](https://github.com/thunderbird/thunderbird-android/stargazers)  
   **The flagship open-source mobile email client.** **Apache-2.0 licensed**. Privacy-focused, unified inbox, multi-account support, OpenPGP encryption, and seamless sync with Thunderbird desktop.
 
-- **[Inbox Zero](https://github.com/elie222/inbox-zero)** [![GitHub stars](https://img.shields.io/github/stars/elie222/inbox-zero?style=social&color=white)](https://github.com/elie222/inbox-zero/stargazers)  
+- **[Inbox Zero](https://github.com/elie222/inbox-zero)** [![GitHub_Stars](https://img.shields.io/github/stars/elie222/inbox-zero?style=social&color=white)](https://github.com/elie222/inbox-zero/stargazers)  
   **The most complete open-source AI email assistant and client.** Works on Gmail or Outlook with an AI Personal Assistant, plain-English AI Rules, Reply Zero tracking, Bulk Unsubscriber, Cold Email Blocker, Email Analytics, Meeting Briefs, and Slack/Telegram integration. Self-hostable via `npx @inbox-zero/cli setup`.
 
-- **[Roundcube Webmail](https://github.com/roundcube/roundcubemail)** [![GitHub stars](https://img.shields.io/github/stars/roundcube/roundcubemail?style=social&color=white)](https://github.com/roundcube/roundcubemail/stargazers)  
+- **[Roundcube Webmail](https://github.com/roundcube/roundcubemail)** [![GitHub_Stars](https://img.shields.io/github/stars/roundcube/roundcubemail?style=social&color=white)](https://github.com/roundcube/roundcubemail/stargazers)  
   **Browser-based multilingual IMAP client.** **GPL-3.0 licensed**. Offers an application-like user interface with MIME support, address book, folder manipulation, message searching, spell checking, and a rich plugin API.
 
-- **[Macro Mail](https://github.com/macro-inc/macro)** [![GitHub stars](https://img.shields.io/github/stars/macro-inc/macro?style=social&color=white)](https://github.com/macro-inc/macro/stargazers)  
+- **[Macro Mail](https://github.com/macro-inc/macro)** [![GitHub_Stars](https://img.shields.io/github/stars/macro-inc/macro?style=social&color=white)](https://github.com/macro-inc/macro/stargazers)  
   **Open-source workspace combining email, chat, tasks, and AI agents.** **AGPL-3.0 licensed**. Keyboard-first design with `@mention` for people, docs, tasks, and channels, built-in chat, task management, and AI agents for drafting and automations.
 
-- **[Flectar Mail](https://github.com/flectar/mail)** [![GitHub stars](https://img.shields.io/github/stars/flectar/mail?style=social&color=white)](https://github.com/flectar/mail/stargazers)  
+- **[Flectar Mail](https://github.com/flectar/mail)** [![GitHub_Stars](https://img.shields.io/github/stars/flectar/mail?style=social&color=white)](https://github.com/flectar/mail/stargazers)  
   **Open-source email client built for speed.** **AGPL-3.0 licensed**. Native performance, instant startup, and as little as 20 MB of RAM for users wanting a fast, lightweight desktop client.
 
-- **[SnappyMail](https://github.com/the-djmaze/snappymail)** [![GitHub stars](https://img.shields.io/github/stars/the-djmaze/snappymail?style=social&color=white)](https://github.com/the-djmaze/snappymail/stargazers)  
+- **[SnappyMail](https://github.com/the-djmaze/snappymail)** [![GitHub_Stars](https://img.shields.io/github/stars/the-djmaze/snappymail?style=social&color=white)](https://github.com/the-djmaze/snappymail/stargazers)  
   **Simple, modern, and fast web-based email client.** **AGPL-3.0 licensed**. Lightweight PHP-based webmail with low server footprint, PGP encryption, Sieve filtering, and modern responsive UI.
 
 ### 🌱 Additional Open-Source Options
